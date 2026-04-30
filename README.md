@@ -1,6 +1,6 @@
-# 4padel MatchMaker Public Pages
+# Padel MatchMaker Public Pages
 
-Public privacy and support pages for the 4padel MatchMaker Chrome extension.
+Public privacy and support pages for the Padel MatchMaker Chrome extension.
 
 - `privacy.html`
 - `support.html`
